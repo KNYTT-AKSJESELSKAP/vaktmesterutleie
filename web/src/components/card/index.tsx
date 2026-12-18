@@ -14,7 +14,7 @@ export default function Card({ children, className, image, imgSize }: Props) {
   return (
     <div
       className={cn(
-        'rounded-md border border-neutral-200 overflow-hidden relative hover:shadow-sm transition',
+        'rounded-none border border-neutral-200 overflow-hidden relative hover:shadow-sm transition',
         className
       )}
     >

@@ -14,12 +14,12 @@ export default function LatestProjects({ projects }: { projects: Project[] }) {
         />
         <Link
           href="/prosjekt"
-          className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-neutral-900 hover:underline"
+          className="mb-6 inline-flex items-center gap-2 text-sm font-semibold text-neutral-900 underline-offset-4 hover:underline"
         >
           Sjå alle prosjekt
         </Link>
       </div>
-      <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
+      <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3">
         {projects.map((item) => (
           <ProjectCard key={item._id} item={item} />
         ))}

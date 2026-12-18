@@ -28,7 +28,7 @@ function Price({ rental }: { rental: Rental }) {
         </span>
       </p>
       {showWeek && (
-        <p className="w-fit rounded-full bg-gray-100 px-2.5 py-0.5 text-xs font-medium tabular-nums text-gray-700">
+        <p className="w-fit rounded-none bg-gray-100 px-2.5 py-0.5 text-xs font-medium tabular-nums text-gray-700">
           {formatPrice(week)} kr / veke
         </p>
       )}
@@ -42,7 +42,7 @@ export default function RentalCard({ items }: { items: Rental[] }) {
       {items.map((data) => (
         <li
           key={data._id}
-          className="group relative flex flex-col overflow-hidden rounded-xl border bg-white transition duration-200 hover:-translate-y-0.5 hover:shadow-lg"
+          className="group relative flex flex-col overflow-hidden rounded-none border bg-white"
         >
           <div className="relative aspect-[4/3] overflow-hidden bg-gray-50">
             {data.image?.image ? (
@@ -50,7 +50,7 @@ export default function RentalCard({ items }: { items: Rental[] }) {
                 src={urlFor(data.image.image).width(800).url()}
                 fill
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover transition duration-500 group-hover:scale-105"
+                className="object-cover transition-transform duration-150 ease-out group-hover:scale-[1.03]"
                 alt={data.image.alt ?? data.title}
               />
             ) : (
@@ -71,14 +71,14 @@ export default function RentalCard({ items }: { items: Rental[] }) {
 
           <div className="flex items-center justify-between gap-4 border-t bg-gray-50/70 px-5 py-4">
             <Price rental={data} />
-            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition group-hover:gap-2.5">
+            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-none bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground">
               Lei
-              <ArrowRight className="size-4" />
+              <ArrowRight className="size-4 transition-transform duration-150 ease-out group-hover:translate-x-1" />
             </span>
           </div>
 
           <Link
-            className="absolute inset-0 rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+            className="absolute inset-0 rounded-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
             href={`/kontakt?utstyr=${encodeURIComponent(data.title)}`}
             aria-label={`Lei ${data.title}`}
           />

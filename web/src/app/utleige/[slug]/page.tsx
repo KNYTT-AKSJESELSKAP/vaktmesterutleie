@@ -1,6 +1,6 @@
 import PageBreadcrumb from '@/components/breadcrumb'
 import EmptyState from '@/components/empty-state'
-import PageHeader from '@/components/page-header'
+import PageBand from '@/components/page-header/band'
 import Section from '@/components/wrapper/section'
 import RentalCard from '@/features/utleige/components/utleige/rental-card'
 import { client } from '@/sanity/client'
@@ -39,16 +39,13 @@ export default async function Page({ params }: Params) {
 
   return (
     <Section className="flex flex-col gap-14 min-h-screen pb-40">
-      <div className="bg-white border-b py-20">
-        <Section constraint>
-          <PageHeader
-            label="utleigekatalog"
-            title={category.title}
-            subtitle="Tilhengarar, stillas, stigar og verktøy til gode prisar. Hent sjølv eller avtal levering."
-          />
-          <PageBreadcrumb title={category.title} />
-        </Section>
-      </div>
+      <PageBand
+        label="utleigekatalog"
+        title={category.title}
+        subtitle="Tilhengarar, stillas, stigar og verktøy til gode prisar. Hent sjølv eller avtal levering."
+      >
+        <PageBreadcrumb title={category.title} />
+      </PageBand>
       <Section constraint>
         {items.length > 0 ? (
           <RentalCard items={items} />

@@ -26,7 +26,7 @@ export default async function RentalCategoryCard() {
       {categories.map((item) => (
         <li
           key={item._id}
-          className="group relative flex flex-col overflow-hidden rounded-lg border bg-white transition hover:-translate-y-0.5 hover:shadow-lg"
+          className="group relative flex flex-col overflow-hidden rounded-none border bg-white"
         >
           <div className="relative aspect-[4/3] overflow-hidden bg-gray-50">
             {item.cover?.image && (
@@ -34,7 +34,7 @@ export default async function RentalCategoryCard() {
                 src={urlFor(item.cover.image).width(800).url()}
                 fill
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                className="object-cover transition duration-500 group-hover:scale-105"
+                className="object-cover transition-transform duration-150 ease-out group-hover:scale-[1.03]"
                 alt=""
               />
             )}
@@ -48,7 +48,7 @@ export default async function RentalCategoryCard() {
           </div>
 
           <Link
-            className="absolute inset-0 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
+            className="absolute inset-0 rounded-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-900"
             aria-label={`Gå til ${item.title}`}
             href={`/utleige/${item.slug.current}`}
           />

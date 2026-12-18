@@ -28,7 +28,7 @@ export default function BeforeAfter({
   return (
     <div
       ref={ref}
-      className="relative aspect-[16/10] w-full cursor-ew-resize select-none overflow-hidden rounded-md"
+      className="relative aspect-[16/10] w-full cursor-ew-resize select-none overflow-hidden rounded-none"
       onMouseDown={(e) => {
         dragging.current = true
         move(e.clientX)
@@ -57,10 +57,10 @@ export default function BeforeAfter({
         />
       </div>
 
-      <span className="absolute left-3 top-3 rounded-full bg-black/60 px-3 py-1 text-xs text-white">
+      <span className="absolute left-3 top-3 rounded-none bg-black/60 px-3 py-1 text-xs text-white">
         Før
       </span>
-      <span className="absolute right-3 top-3 rounded-full bg-black/60 px-3 py-1 text-xs text-white">
+      <span className="absolute right-3 top-3 rounded-none bg-black/60 px-3 py-1 text-xs text-white">
         Etter
       </span>
 
@@ -68,7 +68,7 @@ export default function BeforeAfter({
         className="absolute inset-y-0 w-0.5 bg-white"
         style={{ left: `${pos}%` }}
       >
-        <div className="absolute left-1/2 top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white text-neutral-700 shadow">
+        <div className="absolute left-1/2 top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-none bg-white text-neutral-700 shadow">
           <ChevronsLeftRight size={16} />
         </div>
       </div>

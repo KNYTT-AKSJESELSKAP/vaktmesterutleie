@@ -25,18 +25,20 @@ export default async function Page() {
     <div className="flex flex-col">
       <Hero />
 
-      <Section constraint className="py-20">
+      <Section className="pt-20 pb-20">
         <Services />
       </Section>
 
-      <Section constraint className="pb-20">
+      <Section className="pb-24">
         <WhyUs />
       </Section>
 
       {projects.length >= MIN_PROJECTS && (
-        <Section constraint className="py-20">
-          <LatestProjects projects={projects} />
-        </Section>
+        <div className="bg-neutral-100">
+          <Section constraint className="py-24">
+            <LatestProjects projects={projects} />
+          </Section>
+        </div>
       )}
 
       <CTA

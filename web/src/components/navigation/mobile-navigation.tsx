@@ -32,7 +32,7 @@ export default function MobileNavigation({ items, open, onClose }: Props) {
           <button
             aria-label="Lukk meny"
             onClick={onClose}
-            className="rounded-full p-2 transition hover:bg-neutral-100"
+            className="rounded-none p-2 transition hover:bg-neutral-100"
           >
             <X className="h-5 w-5" />
           </button>
@@ -44,7 +44,7 @@ export default function MobileNavigation({ items, open, onClose }: Props) {
               <Link
                 href={item.href}
                 onClick={onClose}
-                className="flex items-center justify-between rounded-md px-4 py-4 text-lg font-medium text-neutral-800 transition hover:bg-neutral-50"
+                className="flex items-center justify-between rounded-none px-4 py-4 text-lg font-medium text-neutral-800 transition hover:bg-neutral-50"
               >
                 {item.label}
               </Link>
@@ -56,7 +56,7 @@ export default function MobileNavigation({ items, open, onClose }: Props) {
           <Link
             href="/kontakt"
             onClick={onClose}
-            className="flex items-center justify-center gap-2 rounded-md bg-neutral-900 px-6 py-4 text-base font-medium text-white transition hover:bg-neutral-800"
+            className="flex items-center justify-center gap-2 rounded-none bg-neutral-900 px-6 py-4 text-base font-medium text-white transition hover:bg-neutral-800"
           >
             Få eit gratis tilbod
           </Link>

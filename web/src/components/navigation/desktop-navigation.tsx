@@ -16,7 +16,7 @@ export default function DesktopNavigation({
         {items.map((item) => (
           <li
             className={cn(
-              'text-sm text-gray-600 hover:text-gray-900 px-2 py-1 rounded-md transition hover:bg-gray-100',
+              'text-sm text-gray-600 hover:text-gray-900 px-2 py-1 rounded-none transition hover:bg-gray-100',
               {
                 'bg-gray-100 text-black': pathname === item.href,
               }

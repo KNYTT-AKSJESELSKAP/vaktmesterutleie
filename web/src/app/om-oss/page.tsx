@@ -1,5 +1,5 @@
 import CTA from '@/components/cta'
-import PageHeader from '@/components/page-header'
+import PageBand from '@/components/page-header/band'
 import Section from '@/components/wrapper/section'
 import { Metadata } from 'next'
 import Image from 'next/image'
@@ -18,21 +18,17 @@ const FACTS = [
 export default function Page() {
   return (
     <div className="flex flex-col">
-      <div className="bg-white border-b py-20">
-        <Section constraint>
-          <PageHeader
-            label="om oss"
-            title="Vaktmesterutleie"
-            subtitle="Handverk, utstyr og inspeksjon under same tak."
-          />
-        </Section>
-      </div>
+      <PageBand
+        label="om oss"
+        title="Vaktmesterutleie"
+        subtitle="Handverk, utstyr og inspeksjon under same tak."
+      />
 
       <Section
         constraint
         className="grid grid-cols-1 items-center gap-10 py-20 md:grid-cols-2 md:gap-16"
       >
-        <div className="relative aspect-[5/6] overflow-hidden rounded-md bg-gray-200">
+        <div className="relative aspect-[5/6] overflow-hidden rounded-none bg-gray-200">
           <Image
             src="/sivert.jpg"
             fill

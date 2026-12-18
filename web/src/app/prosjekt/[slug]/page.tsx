@@ -89,7 +89,7 @@ export default async function ProjectPage({
               className="object-cover"
               alt={project.beforeImage!.alt ?? 'Før'}
             />
-            <span className="absolute left-4 top-4 z-10 rounded-full bg-black/60 px-3 py-1 text-xs text-white">
+            <span className="absolute left-4 top-4 z-10 rounded-none bg-black/60 px-3 py-1 text-xs text-white">
               Før
             </span>
           </ComparisonItem>
@@ -100,7 +100,7 @@ export default async function ProjectPage({
               className="object-cover"
               alt={project.afterImage!.alt ?? 'Etter'}
             />
-            <span className="absolute right-4 top-4 z-10 rounded-full bg-black/60 px-3 py-1 text-xs text-white">
+            <span className="absolute right-4 top-4 z-10 rounded-none bg-black/60 px-3 py-1 text-xs text-white">
               Etter
             </span>
           </ComparisonItem>
@@ -112,17 +112,17 @@ export default async function ProjectPage({
         {/* metadata som chips */}
         <div className="mt-8 flex flex-wrap items-center gap-2">
           {project.category && (
-            <span className="rounded-full bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
+            <span className="rounded-none bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
               {CATEGORY_LABELS[project.category] ?? project.category}
             </span>
           )}
           {project.location && (
-            <span className="rounded-full bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
+            <span className="rounded-none bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
               {project.location}
             </span>
           )}
           {project.date && (
-            <span className="rounded-full bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
+            <span className="rounded-none bg-neutral-100 px-3 py-1 text-sm font-medium text-neutral-700">
               {new Date(project.date).toLocaleDateString('nn-NO', {
                 month: 'long',
                 year: 'numeric',
@@ -141,7 +141,7 @@ export default async function ProjectPage({
           </p>
         )}
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-md border  p-6 sm:flex-row sm:items-center bg-white">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 rounded-none border  p-6 sm:flex-row sm:items-center bg-white">
           <div>
             <p className="text-lg font-semibold">Ønskjer du liknande arbeid?</p>
             <p className="text-sm text-neutral-600">
@@ -151,7 +151,7 @@ export default async function ProjectPage({
           <Button asChild>
             <Link
               href="/kontakt"
-              className="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-5 py-3 text-white transition hover:bg-neutral-800"
+              className="inline-flex items-center gap-2 rounded-none bg-neutral-900 px-5 py-3 text-white transition hover:bg-neutral-800"
             >
               Ta kontakt
             </Link>
