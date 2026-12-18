@@ -26,7 +26,7 @@ export const RENTAL_BY_ID_QUERY = defineQuery(
   `*[_type == "rental" && _id == $id][0]{_id, title, image, available, pricePerDay, pricePerWeek, specs, description}`
 )
 
-export const PROJECT_QUERY = `*[_type == "project"] | order(date desc) {
+export const PROJECT_QUERY = `*[_type == "project" && defined(slug.current)] | order(date desc) {
   _id,
   title,
   slug,
