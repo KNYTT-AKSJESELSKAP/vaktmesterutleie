@@ -6,7 +6,7 @@ export default function Hamburger({ onOpen }: { onOpen: () => void }) {
     <Button
       aria-label="Open navigation menu"
       onClick={onOpen}
-      className="rounded-full"
+      className="rounded-none"
       variant="outline"
     >
       <Menu size={24} aria-hidden="true" />

@@ -171,7 +171,7 @@ export const ComparisonHandle = ({ className, children, ...props }: ComparisonHa
         <>
           <div className="-translate-x-1/2 absolute left-1/2 h-full w-1 bg-background" />
           {mode === "drag" && (
-            <div className="z-50 flex items-center justify-center rounded-sm bg-background px-0.5 py-1">
+            <div className="z-50 flex items-center justify-center rounded-none bg-background px-0.5 py-1">
               <GripVerticalIcon className="h-4 w-4 select-none text-muted-foreground" />
             </div>
           )}
@@ -185,7 +185,7 @@ export const ComparisonHandle = ({ className, children, ...props }: ComparisonHa
 export function Demo() {
   return (
     <div className="fixed inset-0 flex items-center justify-center p-8">
-      <Comparison className="aspect-video max-w-lg rounded-xl overflow-hidden">
+      <Comparison className="aspect-video max-w-lg rounded-none overflow-hidden">
         <ComparisonItem position="left">
           <img
             src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80"

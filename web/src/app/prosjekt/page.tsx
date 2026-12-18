@@ -1,5 +1,5 @@
 import EmptyState from '@/components/empty-state'
-import PageHeader from '@/components/page-header'
+import PageBand from '@/components/page-header/band'
 import Section from '@/components/wrapper/section'
 import ProjectCard from '@/features/projects/components/project-card/card'
 import { client } from '@/sanity/client'
@@ -18,15 +18,11 @@ export default async function Page() {
 
   return (
     <Section className="flex flex-col gap-14 min-h-screen pb-40">
-      <div className="bg-white border-b py-20">
-        <Section constraint>
-          <PageHeader
-            title="Prosjektgalleri"
-            label="tidlegare arbeid"
-            subtitle="Sjå før- og etterbilete frå prosjekt me har gjennomført."
-          />
-        </Section>
-      </div>
+      <PageBand
+        title="Prosjektgalleri"
+        label="tidlegare arbeid"
+        subtitle="Sjå før- og etterbilete frå prosjekt me har gjennomført."
+      />
       <Section constraint>
         {data.length > 0 ? (
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">

@@ -24,7 +24,7 @@ function ContactRow({
 export default function ContactInfo() {
   return (
     <Container className="flex flex-col gap-6">
-      <div className="rounded-md border bg-white p-6 sm:p-8">
+      <div className="rounded-none border bg-white p-6 sm:p-8">
         <h2 className="text-xl font-bold text-gray-900">Kontaktinfo</h2>
 
         <ul className="mt-6 flex flex-col gap-6">
@@ -51,10 +51,10 @@ export default function ContactInfo() {
         </ul>
       </div>
 
-      <div className="flex flex-col items-center gap-2 rounded-md border bg-white p-6 text-center sm:p-8">
+      <div className="flex flex-col items-center gap-2 rounded-none border bg-white p-6 text-center sm:p-8">
         <p className="text-xl font-bold text-gray-900">Hastar det?</p>
         <p className="text-sm text-gray-500">Ring oss direkte for rask hjelp</p>
-        <Button asChild size="lg" className="mt-2 w-full rounded-md">
+        <Button asChild size="lg" className="mt-2 w-full rounded-none">
           <Link href={PHONE_HREF}>{PHONE}</Link>
         </Button>
       </div>

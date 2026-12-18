@@ -21,12 +21,12 @@ const item: Variants = {
 export default function Hero() {
   return (
     <MotionConfig reducedMotion="user">
-      <div className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-white md:min-h-[660px] md:items-center">
+      <div className="relative isolate flex items-start overflow-hidden bg-white md:min-h-[660px] md:items-center">
         <motion.div
           initial={{ opacity: 0, scale: 1.04 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="absolute inset-0 -z-20 md:left-[35%] md:[mask-image:linear-gradient(to_right,transparent,black_35%)]"
+          className="absolute inset-x-0 top-0 -z-20 h-[380px] md:inset-0 md:h-auto md:left-[35%] md:[mask-image:linear-gradient(to_right,transparent,black_35%)]"
         >
           <Image
             src="/sivert.jpg"
@@ -39,10 +39,10 @@ export default function Hero() {
         </motion.div>
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-gradient-to-t from-white from-35% via-white/70 to-transparent md:hidden"
+          className="absolute inset-x-0 top-0 -z-10 h-[380px] bg-gradient-to-t from-white from-0% via-transparent via-40% to-transparent md:hidden"
         />
 
-        <div className="mx-auto w-full max-w-6xl px-4 py-16 md:py-24">
+        <div className="mx-auto w-full max-w-6xl px-4 pt-[340px] pb-16 md:py-24">
           <motion.div
             className="flex max-w-lg flex-col gap-6"
             variants={container}
@@ -54,7 +54,7 @@ export default function Hero() {
             </motion.span>
             <motion.h1
               variants={item}
-              className="hero-title text-balance md:text-5xl md:leading-tight"
+              className="hero-title text-balance md:text-6xl"
             >
               Handverk du kan stole på.
             </motion.h1>

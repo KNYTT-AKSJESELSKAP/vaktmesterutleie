@@ -52,7 +52,7 @@ export default function ServiceForm() {
     return () => clearTimeout(timer)
   }, [status])
   return (
-    <Container className="bg-white p-4 rounded-md border">
+    <Container className="bg-white p-4 rounded-none border">
       <Container className="mb-6">
         <p className="card-title">Bestill teneste</p>
         <p className="card-subtitle">
